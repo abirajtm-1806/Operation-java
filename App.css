@@ -1,18 +1,81 @@
-{
-  "name": "react",
-  "private": true,
-  "version": "1.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build --base ./"
-  },
-  "dependencies": {
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^5.0.8"
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f5ef;
+  color: #252525;
+  font-family: Arial, sans-serif;
+}
+
+.site-header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wordmark {
+  font-weight: bold;
+  font-size: 22px;
+  color: #252525;
+  text-decoration: none;
+}
+
+.hero {
+  min-height: 70vh;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero h1 {
+  font-size: clamp(50px, 9vw, 110px);
+  line-height: 0.95;
+}
+
+.hero h1 span {
+  color: #c47743;
+}
+
+.primary-link {
+  display: inline-block;
+  padding: 15px 25px;
+  background: #252525;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+}
+
+.modules-section {
+  padding: 60px 8%;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.module-card {
+  padding: 35px;
+  min-height: 180px;
+  background: #e9dfcf;
+  color: #252525;
+  text-decoration: none;
+  border-radius: 15px;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .module-grid {
+    grid-template-columns: 1fr;
   }
 }
